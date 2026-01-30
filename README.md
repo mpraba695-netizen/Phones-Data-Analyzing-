@@ -1,28 +1,29 @@
 
-📱 Phone Data Analysis – Excel
+# 📱 Phone Data Analysis – Excel
 
-📌 Project Overview
+## 📌 Project Overview
 
 This project focuses on analyzing mobile phone data using MS Excel to understand trends in mobile phone models, pricing, specifications, and launch patterns. An interactive Excel dashboard was created to visualize insights such as brand-wise models, RAM distribution, processor usage, and top expensive phones.
 
 <img width="1169" height="415" alt="image" src="https://github.com/user-attachments/assets/083d523d-4918-4162-8ca2-be7d9bc9519d" />
 
 
-🛠 Tools Used
 
-Microsoft Excel
+## 🛠 Tools Used
 
-Pivot Tables
+👉Microsoft Excel
 
-Pivot Charts
+👉Pivot Tables
 
-Excel Formulas
+👉Pivot Charts
 
-Slicers & Filters
+👉Excel Formulas
 
-Dashboard Design
+👉Slicers & Filters
 
-📊 Dataset Summary
+👉Dashboard Design
+
+## 📊 Dataset Summary
 
 Total Companies: 9
 
@@ -30,13 +31,13 @@ Total Mobile Models: 1000
 
 Launch Years Covered: 2018 – 2025
 
-📈 Key Analysis Performed
+## 📈 Key Analysis Performed
 
-🔹 Brand-wise Analysis
+### 🔹 Brand-wise Analysis
 
 Analyzed number of phone models by company Compared brands like Apple, Samsung, Xiaomi, Oppo, Vivo, Realme, Nokia, Motorola, and OnePlus
 
-🔹 Price Analysis
+### 🔹 Price Analysis
 
 Identified Top 10 most expensive phones in India
 
@@ -44,7 +45,7 @@ Identified Top 10 most expensive phones in the USA
 
 Compared flagship pricing across brands
 
-🔹 Specification Analysis
+### 🔹 Specification Analysis
 
 Analyzed Phones by RAM
 
@@ -57,13 +58,13 @@ Samsung
 Nokia
 (Snapdragon, MediaTek, Apple A-Series, Tensor, Exynos)
 
-🔹 Time-based Analysis
+### 🔹 Time-based Analysis
 
 Analyzed phones launched by year
 
 Identified trends in mobile launches from 2019 to 2024
 
-🎛 Dashboard Features
+## 🎛 Dashboard Features
 
 Interactive slicers for:
 
@@ -79,30 +80,30 @@ Total Phones
 
 Total Models
 
-📌 Key Insights
+## 📌 Key Insights
 
-Certain brands release significantly more models than others
+👉 Certain brands release significantly more models than others
 
-Premium pricing trends differ between India and USA markets
+👉 Premium pricing trends differ between India and USA markets
 
-Snapdragon and MediaTek are the most commonly used processors
+👉 Snapdragon and MediaTek are the most commonly used processors
 
-Mobile launches peaked in specific years showing market trends
+👉 Mobile launches peaked in specific years showing market trends
 
-🎯 Project Outcome
+## 🎯 Project Outcome
 
-Built a complete Excel dashboard for mobile phone data analysis
+ ✔ Built a complete Excel dashboard for mobile phone data analysis
 
-Improved hands-on skills in data cleaning, Pivot Tables, charts, and reporting
+ ✔ Improved hands-on skills in data cleaning, Pivot Tables, charts, and reporting
 
-Demonstrated ability to convert raw data into meaningful insights using Excel
+ ✔ Demonstrated ability to convert raw data into meaningful insights using Excel
 
-🧠 Skills Demonstrated
+## 🧠 Skills Demonstrated
 
-Excel Data Analysis
+ ✔ Excel Data Analysis
 
-Dashboard Creation
+ ✔ Dashboard Creation
 
-Data Visualization
+ ✔ Data Visualization
 
-Analytical Thinking
+ ✔ Analytical Thinking

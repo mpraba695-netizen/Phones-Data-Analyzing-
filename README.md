@@ -66,7 +66,7 @@ Identified trends in mobile launches from 2019 to 2024
 
 ## 🎛 Dashboard Features
 
-Interactive slicers for:
+### Interactive slicers for:
 
 Launch Year
 
@@ -74,7 +74,7 @@ Company Name
 
 Dynamic charts that update based on selected filters
 
-Clear KPI cards showing:
+### Clear KPI cards showing:
 
 Total Phones
 
